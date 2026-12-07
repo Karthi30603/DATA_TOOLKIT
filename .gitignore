@@ -1,0 +1,19 @@
+# secrets: never commit
+creds/*
+pipeline/config/
+*.env
+*.pem
+*pass*.txt
+*_sa.json
+# third-party libs / data / run state
+pipeline/pylib/
+pipeline/index/
+pipeline/jobs/
+pipeline/logs/
+__pycache__/
+*.pyc
+*.log
+# credential tooling stays local
+creds/
+github/
+gcs/setup_gcloud.sh
